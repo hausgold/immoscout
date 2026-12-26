@@ -1,6 +1,10 @@
 ### next
 
-* Upgraded the `webmock` gem to 6.0 and the `vcr` gem to 6.4 (#42)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 2.15.0 (26 December 2026)
+
+* Upgraded the `webmock` gem to 6.0 and the `vcr` gem to 6.4 ([#42](https://github.com/hausgold/immoscout/pull/42))
 
 ### 2.14.0 (28 September 2026)
 
