@@ -1,6 +1,10 @@
 ### next
 
-* Added Ruby 4.1 support (#43)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 2.16.0 (28 December 2026)
+
+* Added Ruby 4.1 support ([#43](https://github.com/hausgold/immoscout/pull/43))
 
 ### 2.15.0 (26 December 2026)
 
